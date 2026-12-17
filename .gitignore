@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Linter/formatter
+.ruff_cache/
+
+# Secrets / local configuration
+.env
+
+# Sec
+src/sec/
+
+# Data snapshots (downloaded bulk data, up to ~1.5 GB per run)
+assets/sec/
+
+# Debuging scripts
+src/sec/_debug/
