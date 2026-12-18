@@ -6,7 +6,7 @@ A collection of small equity related projects I've worked on.
 
 | Project | Description |
 |---------|-------------|
-| [Markowitz Portfolio](src/portfolio-optimization/01_long_only.ipynb) |  |
+| [Markowitz Portfolio](src/portfolio-optimization/01_long_only.ipynb) |  Long Only Markowitz portfolio optimization using cvxpy |
 
 
 ## References
